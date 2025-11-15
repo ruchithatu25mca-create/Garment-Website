@@ -1,0 +1,64 @@
+.shadow{
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2), 0 4px 10px 0 rgba(0, 0, 0, 0.19);
+}
+
+.hovershadow:hover{
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2), 0 4px 10px 0 rgba(0, 0, 0, 0.19);
+}
+
+#overlay{
+     
+        position: fixed;
+        display: none;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0,0,0,0.8);
+        z-index: 20;
+        cursor: pointer;
+        overflow-y: scroll;
+      
+}
+
+.tp{
+    padding-top: 100px;
+}
+
+
+.fs{
+    font-size: 20px;
+    font-weight: bolder;
+    background-color: white;
+}
+
+li:hover{
+    background-color: orange;
+}
+
+.footerpadding{
+    padding-top:60px ;
+}
+
+.footerfixed{
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+}
+
+.productlist{
+	height:100vh;
+	overflow-y:scroll;
+	}
+
+	.productlist::-webkit-scrollbar {
+    display: none;
+}
+
+
+.productlist {
+  -ms-overflow-style: none; 
+  scrollbar-width: none;  
+}
